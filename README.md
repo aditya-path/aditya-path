@@ -3,9 +3,9 @@
 **Senior DevOps Engineer · 5+ Years · India**
 
 [![Profile Views](https://komarev.com/ghpvc/?username=adityapathak&color=0e75b6&style=flat)](https://github.com/adityapathak)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-adityapathak-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/adityapathak)
-[![GitHub](https://img.shields.io/badge/GitHub-adityapathak-181717?style=flat&logo=github)](https://github.com/adityapathak)
-[![Phone](https://img.shields.io/badge/Phone-+91--7355621959-25D366?style=flat&logo=whatsapp)](tel:+917355621959)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-adityapathak-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-pathak-88b776166)
+[![GitHub](https://img.shields.io/badge/GitHub-adityapathak-181717?style=flat&logo=github&logoColor=white)](https://github.com/aditya-path)
+[![Phone](https://img.shields.io/badge/Phone-+91--7355621959-25D366?style=flat&logo=whatsapp&logoColor=white)](tel:+917355621959)
 
 ---
 
