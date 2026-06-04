@@ -38,7 +38,7 @@ Experienced in **Disaster Recovery (DR)** design, RPO/RTO planning, and cross-re
 
 ## 📄 Resume
 
-🔗 [**Download / View Resume**](https://linkedin.com/in/adityapathak)
+🔗 [**Download / View Resume**](https://www.linkedin.com/in/aditya-pathak-88b776166/)
 
 ---
 
@@ -50,14 +50,6 @@ Experienced in **Disaster Recovery (DR)** design, RPO/RTO planning, and cross-re
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityapathak&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityapathak&layout=compact&theme=github_dark&hide_border=true" height="150" />
-</p>
-
----
 
 ## 🤝 Connect with Me
 
